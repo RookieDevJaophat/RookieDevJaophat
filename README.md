@@ -1,17 +1,44 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Chakkaphat Seachao
-===========================================================================================================================================
+<h1 align = "center"> Hi there, I'm Chakkaphat Seachao 👋 </h1>
+<h3 align = "center"> "Always learning, always coding. Journey to Full-Stack." </h3>
 
-RookieDevJaophat
-----------------
-
-"Always learning, always coding. Journey to Full-Stack."
-
-* 🌍  I'm based in Chiang Mai Thailand
-* 🖥️  See my portfolio at [JaophatDev](http://www.dexwatdev.com/JaophatDev/)
-* ✉️  You can contact me at [cs.jaophat@gmail.com](mailto:cs.jaophat@gmail.com)
-* 🧠  I'm currently learning PHP React JavaScript
-<p align="left"><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a>
+<p align = "center">
+  <a href = "https://github.com/RookieDevJaophat" >
+    <img src = "https://komarev.com/ghpvc/?username=RookieDevJaophat&label=Profile%20views&color=0891b2&style=flat" alt = "Profile Views" />
+  </a>
 </p>
 
-### Socials<p align="left"> <a href="https://www.github.com/RookieDevJaophat" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
+<hr />
 
+### 👨‍💻 About Me
+
+<p align = "left">
+  <ul>
+    <li> 🌍 I'm based in <b> Chiang Mai, Thailand </b> </li>
+    <li> 🎓 Studying Computer Engineering at <b> RMUTL </b> </li>
+    <li> 🖥️ Portfolio : <a href = "http://www.dexwatdev.com/JaophatDev/" > JaophatDev </a> </li>
+    <li> 🧠 Currently learning : <b> PHP, React, JavaScript </b> </li>
+    <li> ✉️ Contact : <a href = "mailto:cs.jaophat@gmail.com" > cs.jaophat@gmail.com </a> </li>
+  </ul>
+</p>
+
+<hr />
+
+### 🛠️ Tech Stack
+
+<p align = "left">
+  <img src = "https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt = "PHP" />
+  <img src = "https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt = "JavaScript" />
+  <img src = "https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt = "React" />
+  <img src = "https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt = "HTML5" />
+  <img src = "https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt = "CSS3" />
+  <img src = "https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt = "Git" />
+</p>
+
+<hr />
+
+### 📊 GitHub Stats
+
+<p align = "center">
+  <img src = "https://github-readme-stats.vercel.app/api?username=RookieDevJaophat&show_icons=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt = "GitHub Stats" height = "165" />
+  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=RookieDevJaophat&layout=compact&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt = "Top Languages" height = "165" />
+</p>
