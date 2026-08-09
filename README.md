@@ -1,12 +1,6 @@
 <h1 align = "center"> Hi there, I'm Chakkaphat Seachao 👋 </h1>
 <h3 align = "center"> "Always learning, always coding. Journey to Full-Stack." </h3>
 
-<p align = "center">
-  <a href = "https://github.com/RookieDevJaophat" >
-    <img src = "https://komarev.com/ghpvc/?username=RookieDevJaophat&label=Profile%20views&color=0891b2&style=flat" alt = "Profile Views" />
-  </a>
-</p>
-
 <hr />
 
 ### 👨‍💻 About Me
